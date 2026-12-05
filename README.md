@@ -13,13 +13,13 @@ A lightweight, zero-dependency Node.js CLI (`>=18`) to audit any website for **A
 ## Usage
 
 ```bash
-node check.mjs https://dataart.com
+node check.mjs https://example.com
 ```
 
 JSON output for CI pipelines or automated audits:
 
 ```bash
-node check.mjs https://dataart.com --json
+node check.mjs https://example.com --json
 ```
 
 ## Example Output
